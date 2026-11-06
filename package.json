@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@fastify/swagger": "^9.9.1",
-    "ata-validator": "^1.47.0",
+    "ata-validator": "^1.63.1",
     "fastify": "^5.12.5",
     "fastify-ata": "^0.9.6"
   },
